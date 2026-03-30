@@ -1,0 +1,7 @@
+{
+  "name": "Sanctuary",
+  "description": "A smart to-do reminder app with intelligent scheduling, focus mode, and a digital sanctuary aesthetic.",
+  "requestFramePermissions": [
+    "notifications"
+  ]
+}
